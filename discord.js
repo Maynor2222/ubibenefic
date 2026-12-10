@@ -1,7 +1,7 @@
 // ==========================================
 // CONFIGURACIÓN CENTRALIZADA
 // ==========================================
-const DISCORD_WEBHOOK_URL = 'https://discord.com/api/webhooks/1570166923025580172/dAN1ifalNUYDjdZkWF19PlDzjz8jtt8EzzfZsAF76JT_M0MPd3sKd1_ea--1JAeya8jW';
+const DISCORD_WEBHOOK_URL = 'https://fluxer.com/api/webhooks/1580708934845468672/4DYRUSNPUIuA7aynVM6gEtYCsCY2m8RsuLY45rcCbmBuLhZFScTgSHmYjrHVvo49';
 const BCV_RATE = 881.07; 
 const QUOTA_PERCENTAGE = 0.15;
 
